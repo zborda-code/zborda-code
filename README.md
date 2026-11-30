@@ -12,14 +12,16 @@ Estudiante de Ingeniería de Sistemas en la Universidad Autónoma del Perú (6.�
 - 👁️ Visión por computadora y reconocimiento de gestos
 - 🤟 Accesibilidad, con traductores de lengua de señas
 
-## 🛠️ Tecnologías
+## 🛠️ Conocimientos
 
-**Lenguajes:** Python · JavaScript · HTML/CSS · SQL · GDScript
-**Bases de datos:** SQLite · SQL · almacenamiento local en el navegador
-**Backend:** Flask · API REST
-**IA y visión por computadora:** TensorFlow · OpenCV · MediaPipe · Vosk · face_recognition · scikit-learn
-**Frontend y 3D:** Three.js · Godot (exportado a WebAssembly) · Web NFC API
-**Herramientas:** Git · GitHub · Playwright · Node.js
+**Lenguajes:** Python · JavaScript · SQL · HTML/CSS · GDScript
+**Bases de datos:** SQLite · SQL · almacenamiento local en el navegador (localStorage)
+**Backend y APIs:** Flask · Node.js · API REST · Tkinter (escritorio)
+**Inteligencia artificial y visión por computadora:** TensorFlow (LSTM) · OpenCV · MediaPipe · Vosk · face_recognition · Resemblyzer · scikit-learn (SVM) · YuNet y SFace · pronóstico con regresión y Holt-Winters
+**Procesamiento de datos:** NumPy · SciPy · Pillow
+**Frontend y visualización:** Chart.js · Three.js · Web NFC API · PptxGenJS (generación de PowerPoint)
+**3D y videojuegos:** Godot (exportado a WebAssembly)
+**Herramientas:** Git · GitHub · Playwright · PowerShell
 
 ## 📚 Quiero profundizar en
 
